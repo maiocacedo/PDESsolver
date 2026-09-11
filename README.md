@@ -936,7 +936,7 @@ If you use pdesolver in your research, please cite it:
   title        = {pdesolver: Symbolic PDE solver using finite difference discretization},
   organization = {Universidade Tecnológica Federal do Paraná (UTFPR)},
   url          = {https://github.com/maiocacedo/PDESsolver},
-  version      = {0.2.0},
+  version      = {0.2.1},
   year         = {2026}
 }
 ```
