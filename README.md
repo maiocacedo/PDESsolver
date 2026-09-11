@@ -7,6 +7,12 @@
 [![PyPI](https://img.shields.io/pypi/v/pdesolver.svg)](https://pypi.org/project/pdesolver/)
 [![CI](https://github.com/maiocacedo/PDESsolver/actions/workflows/ci.yml/badge.svg)](https://github.com/maiocacedo/PDESsolver/actions/workflows/ci.yml)
 
+Developed at the **Universidade Tecnológica Federal do Paraná (UTFPR)**.
+
+<a href="https://www.utfpr.edu.br/">
+  <img src="https://raw.githubusercontent.com/maiocacedo/PDESsolver/main/logo-utfpr.png" alt="Universidade Tecnológica Federal do Paraná (UTFPR)" width="320">
+</a>
+
 ---
 
 ## Overview
@@ -926,13 +932,19 @@ If you use pdesolver in your research, please cite it:
 
 ```bibtex
 @software{pdesolver,
-  author = {Macedo, Caio},
-  title = {pdesolver: Symbolic PDE solver using finite difference discretization},
-  url = {https://github.com/maiocacedo/PDESsolver},
-  version = {0.1.9},
-  year = {2026}
+  author       = {Macedo, Caio},
+  title        = {pdesolver: Symbolic PDE solver using finite difference discretization},
+  organization = {Universidade Tecnológica Federal do Paraná (UTFPR)},
+  url          = {https://github.com/maiocacedo/PDESsolver},
+  version      = {0.2.0},
+  year         = {2026}
 }
 ```
+
+## Acknowledgments
+
+pdesolver was developed at the **Universidade Tecnológica Federal do Paraná
+(UTFPR)**. We gratefully acknowledge the institutional support of UTFPR.
 
 ## Contributing
 
